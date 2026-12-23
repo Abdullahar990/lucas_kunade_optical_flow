@@ -2,7 +2,7 @@
 
 Tracks points in the webcam picture with the Lucas-Kanade method and draws their paths.
 
-**More:** https://portfolio-zeta-flame-50.vercel.app/notebooks
+**More:** https://m-abdullah-ab.vercel.app/notebooks
 
 ## Run it
 
